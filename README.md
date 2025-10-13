@@ -17,10 +17,10 @@ And most importantly..
 
 I studied at University of Illinois at Chicago and received my BS in Mathematics and Computer Science (2018 - 2022). 
 While I have skills in: 
-> C#
-> C++
-> .NET Framework
-> HTML/CSS/JS
+- C#
+- C++
+- .NET Framework
+- HTML/CSS/JS
 
 I also lacked work experience and grew further away from Software and Web Development. 
 
