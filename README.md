@@ -9,7 +9,7 @@ Currently I'm learning about:
 - Regression Analysis
 - Tableau
 - Power BI
-- R
+- R ![Rstudio](https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=RStudio&logoColor=white)
 - Python
 
 And most importantly..
