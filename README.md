@@ -12,9 +12,9 @@ Currently I'm learning:
 
 I also studied at University of Illinois at Chicago and received my BS in Mathematics and Computer Science (2018 - 2022) 
 I have some background in programming which includes:
-- C#
-- C++
-- .NET Framework
+- [![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white)](#)
+- [![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white)](#)
+- [![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=fff)](#)
 - ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 Check out some of my work!
