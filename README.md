@@ -1,5 +1,3 @@
-# About Me
-
 ## Hi, I'm Danielle!
 
 ### I'm a graduate student at Depaul University pursuing a Masters in Data Science. 
