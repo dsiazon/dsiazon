@@ -1,6 +1,6 @@
 ## Hi, I'm Danielle!
 
-### I'm a graduate student at Depaul University pursuing a Masters in Data Science. 
+### I'm a graduate student at Depaul University pursuing a Masters in Data Science
 
 Currently I'm learning:
 - Data Visualization
